@@ -34,3 +34,6 @@ A `Time` object representing the uptime of this server.
 
 #### autostart (Bool)
 `true/false` depending on the `autostart` value of this server.
+
+#### uid (String)
+The unique identifier of this server.
