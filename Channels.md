@@ -44,13 +44,13 @@ The talk power a client needs to have to speak.
 The id of the icon that is used for that channel.
 
 #### total_clients_family (Integer)
-- no documentation available -
+- no documentation available
 
 #### max_clients (Integer)
 The maximum amount of clients that can join this channel.
 
 #### max_family_clients (Integer)
-- no documentation available -
+- no documentation available
 
 ### Methods
 
