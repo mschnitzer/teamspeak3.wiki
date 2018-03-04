@@ -47,6 +47,7 @@ Example:
 ```ruby
 server = TeamSpeak3::Server.new('127.0.0.1', 10011)
 server.connect
+server.login 'serveradmin', 'password'
 
 virtual_servers = server.virtual_servers
 puts virtual_servers[0].channels
@@ -60,6 +61,7 @@ Example:
 ```ruby
 server = TeamSpeak3::Server.new('127.0.0.1', 10011)
 server.connect
+server.login 'serveradmin', 'password'
 
 virtual_servers = server.virtual_servers
 virtual_servers[0].send_message('Hey Users!')
