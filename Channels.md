@@ -28,8 +28,29 @@ The permission power that is required by a client to subscribe to that channel.
 #### topic (String)
 The channel's topic.
 
+#### flags (Array)
+The flags of this channel. The return value is an Array containing symbols.
+
 #### codec (Integer)
 The codec of that channel. Use method `#codec_name` on a `TeamSpeak3::Channel` reference in order to receive the codec name.
+
+#### codec_quality (Integer)
+The quality of the voice codec ranging from 0 (bad) to 10 (very good). The default is 6. The higher the quality number, the more bandwith will be used.
+
+#### needed_talk_power (Integer)
+The talk power a client needs to have to speak.
+
+#### icon_id (Integer)
+The id of the icon that is used for that channel.
+
+#### total_clients_family (Integer)
+- no documentation available -
+
+#### max_clients (Integer)
+The maximum amount of clients that can join this channel.
+
+#### max_family_clients (Integer)
+- no documentation available -
 
 ### Methods
 
@@ -46,3 +67,16 @@ Here's a list of all available codecs:
 | 3  | CELT Mono |
 | 4  | Opus Voice |
 | 5  | Opus Music |
+
+#### default? (Bool)
+Checks if this is the default channel. The method internally checks for the flag `:default` to be present.
+
+#### flag?(flag) (Bool)
+Checks if the channel has a specific flag. The argument can be a String or a Symbol.
+
+Example:
+```ruby
+if channel.flag?(:permanent)
+  puts "This is a permanent channel. To check for a hardcoded value, better use the existing methods like #permanent?"
+end
+```
