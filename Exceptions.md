@@ -41,3 +41,18 @@ The target type that has been passed to that function.
 ## TeamSpeak3::Exceptions::NotConnected
 
 Will be raised when a method gets called that requires an active connection to a TeamSpeak 3 server.
+
+## TeamSpeak3::Exceptions::QueryLoginFailed
+
+Will be raised when there was an error during the authentication via `TeamSpeak3::Server#login`
+
+## TeamSpeak3::Exceptions::ServerConnectionFailed
+
+Will be raised when there was an error while connecting to a TeamSpeak 3 server.
+
+### Accessible variables:
+#### ip_address
+The ip address of the TeamSpeak 3 server.
+
+#### query_port
+The specified query port.
