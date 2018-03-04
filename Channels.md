@@ -29,7 +29,14 @@ The permission power that is required by a client to subscribe to that channel.
 The channel's topic.
 
 #### codec (Integer)
-The codec of that channel.
+The codec of that channel. Use method `#codec_name` on a `TeamSpeak3::Channel` reference in order to receive the codec name.
+
+### Methods
+
+#### #codec_name (String)
+Returns the name of the current channel codec.
+
+Here's a list of all available codecs:
 
 | ID | Name |
 | -- | ---- |
