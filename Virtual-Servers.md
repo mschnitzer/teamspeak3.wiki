@@ -1,1 +1,1 @@
-# Virtual Servers
+TeamSpeak 3 allows you to create virtual servers on one TeamSpeak 3 server instance. With the default TeamSpeak 3 license, it's only possible to have one virtual server (with 32 slots) at all. See the official [licensing page](http://www.teamspeak.com/en/licensing.html) for more information.
