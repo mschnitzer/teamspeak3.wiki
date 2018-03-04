@@ -69,7 +69,7 @@ Here's a list of all available codecs:
 | 5  | Opus Music |
 
 #### default? (Bool)
-Checks if this is the default channel. The method internally checks for the flag `:default` to be present.
+Checks whether this is the default channel or not. The method internally checks for the flag `:default` to be present.
 
 #### flag?(flag) (Bool)
 Checks if the channel has a specific flag. The argument can be a String or a Symbol.
@@ -79,4 +79,21 @@ Example:
 if channel.flag?(:permanent)
   puts "This is a permanent channel. To check for a hardcoded value, better use the existing methods like #permanent?"
 end
+```
+
+#### password? (Bool)
+Checks whether the channel has a password or not. The method internally checks for the flag `:password` to be present.
+
+#### permanent? (Bool)
+Checks whether this is a permanent channel or not. The method internally checks for the flag `:permanent` to be present.
+
+#### semi_permanent? (Bool)
+Checks whether this is a semi-permanent channel or not. The method internally checks for the flag `:semi_permanent` to be present.
+
+#### send_message(message) (Bool)
+Sends a message to this channel. All clients in that channel can see this message. The method returns true on success. If there was an error while executing this command, the function will raise an `TeamSpeak3::Exceptions::CommandExecutionFailed` exception.
+
+Example:
+```ruby
+channel.send_message("Hey clients in channel [b]#{channel.name}[/b]!")
 ```
