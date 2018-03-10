@@ -11,7 +11,7 @@ A reference to the virtual server that is owning this channel.
 The channel id in the database of the TeamSpeak 3 server instance.
 
 #### pid (Integer)
-The pid of this channel. We don't really know what the `pid` is.
+The parent channel `id`.
 
 #### name (String)
 The name of the channel.
